@@ -135,7 +135,7 @@ Feel free to open issues or create pull requests. Suggested improvements:
 
 ## License
 
-This project does not include a license file in the repository. Add a `LICENSE` file if you want to make the project open-source.
+
 
 ---
 
